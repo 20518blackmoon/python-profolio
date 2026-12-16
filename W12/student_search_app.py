@@ -14,4 +14,4 @@ if submitted:
     st.dataframe(result)
     average = result[["Math", "English"]].mean(axis=1).iloc[0]
     st.metric("平均分數", round(average, 1))
-    st.balloon()
+    st.balloons()
