@@ -3,8 +3,8 @@
 ## 1. 作品簡介與執行結果
 - **本週目標**：把資料摘要、圖表與明細，整合在同一個畫面
 - **執行畫面 / 圖表 / 網頁連結**：
-  <img width="1402" height="891" alt="螢幕擷取畫面 2026-12-09 153008" src="https://github.com" />
-  <img width="1844" height="844" alt="螢幕擷取畫面 2026-12-09 152617" src="https://github.com" />
+<img width="1402" height="891" alt="螢幕擷取畫面 2026-12-09 153008" src="https://github.com/user-attachments/assets/79b83d4d-a408-4dd7-9cbf-22b1701dff3a" />
+<img width="1844" height="844" alt="螢幕擷取畫面 2026-12-09 152617" src="https://github.com/user-attachments/assets/63b9a8c0-5591-467d-9f72-8050aa9ee615" />
 ## 2. 本週核心觀察與 Challenge
 - **我的數據觀察 / 測試結果**：
   - 利用 pd.cut() 將連續成績切分為五個級距後，能一眼看出各班級的成績分布集中在哪個區間
