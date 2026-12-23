@@ -1,9 +1,10 @@
-# W0X｜本週作品名稱
+# W02｜成績統計分析
 
 ## 1. 作品簡介與執行結果
 - **本週目標**：（用 1～2 句話說明這支程式在做什麼）
 - **執行畫面 / 圖表 / 網頁連結**：
-（請在此直接按 Ctrl+V 貼上終端機執行截圖、圖表，或貼上 Streamlit 網址）
+<img width="692" height="499" alt="image" src="https://github.com/user-attachments/assets/ef2bae85-17d9-4d3e-890d-6fbb8cf28964" />
+
 
 ## 2. 本週核心觀察與 Challenge
 - **我的數據觀察 / 測試結果**：
