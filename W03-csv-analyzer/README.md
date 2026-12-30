@@ -4,6 +4,7 @@
 - **本週目標**：讀取students.csv，計算每位學生的國英數三科平均
 - **執行畫面 / 圖表 / 網頁連結**：
 <img width="692" height="499" alt="image" src="https://github.com/user-attachments/assets/ef2bae85-17d9-4d3e-890d-6fbb8cf28964" />
+
 ## 2. 本週核心觀察與 Challenge
 - **我的數據觀察 / 測試結果**：
   - csv.DictReader讀取資料後，可直接用欄位名稱存取成績
