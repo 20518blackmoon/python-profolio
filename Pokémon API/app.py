@@ -13,10 +13,10 @@ raw_input = st.text_input(
 )
 col_a, col_b = st.columns(2)
 search_btn = col_a.button("🔍 開始探索", use_container_width=True)
-gacha_btn = col_b.button("🎲 隨機抽 3 隻寶可夢", use_container_width=True)
+gacha_btn = col_b.button("🎲 隨機抽 5 隻寶可夢", use_container_width=True)
 names = []
 if gacha_btn:
-    names = [str(n) for n in random.sample(range(1, 152), 3)]
+    names = [str(n) for n in random.sample(range(1, 1026), 5)]
     st.info(f"🎲 盲盒抽中圖鑑編號：{', '.join(names)}")
 elif search_btn:
     names = [n.strip() for n in raw_input.split(",") if n.strip()][:5]
@@ -56,7 +56,7 @@ st.subheader("三、能力比較長條圖與明細表")
 df = pd.DataFrame(results)
 df["types"] = df["types"].apply(lambda t: ", ".join(t))
 chart_df = df.set_index("name")[["attack", "defense", "speed"]]
-st.bar_chart(chart_df)
+st.bar_chart(chart_df, stack=False)
 display_df = df[
     ["id", "name", "types", "height_m", "weight_kg", "attack", "defense", "speed"]
 ].rename(
